@@ -4,7 +4,7 @@ Operational analytics for the **Toronto Island Ferry** (Jack Layton Ferry Termin
 
 | | |
 |---|---|
-| **Live dashboard** | `https://Yferry-analytics.streamlit.app` *(add after deploying - see `docs/Deployment_Guide.md`)* |
+| **Live dashboard** | `https://Yferry-analytics.streamlit.app` * - see `docs/Deployment_Guide.md`)* |
 | **Research paper** | `reports/Research_Paper.pdf` |
 | **Executive summary** | `reports/Executive_Summary.pdf` |
 | **Analysis notebook** | `notebooks/01_ferry_capacity_analysis.ipynb` |
