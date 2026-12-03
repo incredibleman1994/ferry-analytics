@@ -5,8 +5,8 @@ Operational analytics for the **Toronto Island Ferry** (Jack Layton Ferry Termin
 | | |
 |---|---|
 | **Live dashboard** | `https://Yferry-analytics.streamlit.app` * - see `docs/Deployment_Guide.md`)* |
-| **Research paper** | `reports/Research_Paper.pdf` |
-| **Executive summary** | `reports/Executive_Summary.pdf` |
+| **Research paper** |  |
+| **Executive summary** |  |
 | **Analysis notebook** | `notebooks/01_ferry_capacity_analysis.ipynb` |
 
 > **Read this first - what "utilization" means here.** The dataset contains ticket *sales* and *redemptions* only. It has no vessel capacity, timetable, cost or destination column. Utilization is therefore a **ticket-activity proxy** measured against a data-driven reference capacity (the 99th percentile of 15-minute activity during service hours, 952 tickets per 15 min). It is evidence for operational review, not a replacement for the actual schedule.
