@@ -1,0 +1,94 @@
+{
+  "quality": {
+    "rows": 261538,
+    "start": "2015-05-01 13:15:00",
+    "end": "2025-12-21 22:15:00",
+    "duplicate_timestamps": 0,
+    "null_cells": 0,
+    "negative_sales": 0,
+    "negative_redemptions": 0,
+    "zero_sales_rows": 20548,
+    "zero_redemption_rows": 27830,
+    "both_zero_rows": 0,
+    "expected_intervals": 373189,
+    "missing_intervals": 111651,
+    "missing_pct": 29.91808440227338,
+    "calendar_days": 3888,
+    "days_without_any_record": 6,
+    "missing_days": [
+      "2015-05-02",
+      "2015-05-03",
+      "2018-01-04",
+      "2021-02-21",
+      "2021-02-22",
+      "2025-01-26"
+    ],
+    "gaps_over_24h": [
+      {
+        "interval_start": "2015-05-04 15:45",
+        "gap_hours": 72.0
+      },
+      {
+        "interval_start": "2018-01-03 12:00",
+        "gap_hours": 28.75
+      },
+      {
+        "interval_start": "2018-01-05 06:30",
+        "gap_hours": 31.25
+      },
+      {
+        "interval_start": "2018-01-06 11:00",
+        "gap_hours": 28.5
+      },
+      {
+        "interval_start": "2021-02-23 15:45",
+        "gap_hours": 70.0
+      },
+      {
+        "interval_start": "2025-01-27 10:15",
+        "gap_hours": 35.0
+      }
+    ],
+    "spikes": {
+      "spikes_flagged": 66,
+      "pct_of_intervals": 0.017685408733912306,
+      "volume_removed": 237319.0,
+      "pct_of_volume": 0.9213644077588125
+    }
+  },
+  "reference_capacity_per_15min": 952.0,
+  "overall_kpis": {
+    "cur_pct": 10.04621653240779,
+    "cpi_pct": 3.7779030311742257,
+    "idle_pct": 73.4101750311137,
+    "strain_mean_min": 146.13812154696134,
+    "strain_max_min": 585.0,
+    "strain_runs": 905.0,
+    "ovs": 1.3444601285132949,
+    "mean_daily_load": 6512.806800618238,
+    "peak_oli": 1.0,
+    "service_intervals": 264353.0
+  },
+  "top10pct_days_share_of_load": 0.4302108246367313,
+  "summer_share_of_tickets": 0.6350212823067376,
+  "top5pct_intervals_share_of_load": 0.3968035317091724,
+  "summer_daily_median_weekday": 12925.0,
+  "summer_daily_median_weekend": 25550.0,
+  "summer_weekend_to_weekday_ratio": 1.97678916827853,
+  "mannwhitney_p": 1.0876357821661238e-30,
+  "summer_weekend_congested_hours_mean": 4.1522491349480966,
+  "summer_weekday_congested_hours_mean": 1.1874135546334716,
+  "busiest_days": {
+    "2016-08-01": 49496.0,
+    "2018-07-01": 49423.0,
+    "2015-07-18": 47243.0,
+    "2025-07-12": 46815.0,
+    "2018-08-05": 45970.0
+  },
+  "low_util_windows_total": 64,
+  "low_util_windows_by_season": {
+    "Summer": 11,
+    "Shoulder": 20,
+    "Off-season": 33
+  }
+}

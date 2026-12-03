@@ -1,0 +1,7 @@
+season,daytype,cur_pct,cpi_pct,idle_pct,strain_mean_min,strain_max_min,strain_runs,ovs,mean_daily_load,peak_oli,service_intervals,total_tickets
+Summer,Weekday,19.9,6.985,42.185,88.783,525.0,456,0.593,12882.342,1.0,49164,9413570
+Summer,Weekend,35.936,24.425,33.813,237.791,585.0,292,0.562,23263.806,1.0,19652,6792189
+Shoulder,Weekday,7.664,1.14,70.577,163.214,480.0,42,0.947,4958.129,1.0,49135,3610214
+Shoulder,Weekend,15.937,5.837,55.847,135.526,540.0,114,0.862,10389.098,1.0,19652,3002154
+Off-season,Weekday,2.048,0.046,96.839,30.0,30.0,1,0.701,1328.014,1.0,90440,1780783
+Off-season,Weekend,2.649,0.011,92.104,0.0,0.0,0,0.986,1720.944,1.0,36310,921115

@@ -1,0 +1,4 @@
+day_band,cur_pct,cpi_pct,idle_pct,strain_mean_min,strain_max_min,strain_runs,ovs,mean_daily_load,peak_oli,service_intervals,total_tickets
+Morning,9.281,4.009,78.058,195.408,585,588,1.366,2126.652,1.0,93288,8242904
+Afternoon,17.178,7.684,56.702,180.646,585,673,1.416,3279.718,1.0,77755,12715467
+Evening,4.868,0.292,82.686,314.797,585,74,1.247,1116.825,1.0,93310,4324345

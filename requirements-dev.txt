@@ -1,0 +1,7 @@
+# Full environment for the notebook, run_analysis.py and figures
+-r requirements.txt
+matplotlib>=3.8
+scipy>=1.11
+jupyter
+ipykernel
+nbformat
